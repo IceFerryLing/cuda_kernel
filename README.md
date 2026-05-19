@@ -1,11 +1,11 @@
-# LeetCuDA - CUDA 学习项目
+# cuda_kernel - CUDA 学习项目
 
-LeetCuDA 是一个深入学习 CUDA 并行计算和优化的教学项目，包含多个模块，展示从基础到高级的 CUDA 编程技巧和性能优化方法。
+cuda_kernel 是一个深入学习 CUDA 并行计算和优化的教学项目，包含多个模块，展示从基础到高级的 CUDA 编程技巧和性能优化方法。
 
 ## 项目结构
 
 ```
-LeetCuDA/
+cuda_kernel/
 ├── elementwise/           # 元素级运算示例
 │   ├── add.cu            # 向量加法（float4 向量化）
 │   └── README.md         # 详细说明
