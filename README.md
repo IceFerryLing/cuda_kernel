@@ -6,13 +6,45 @@ cuda_kernel 是一个深入学习 CUDA 并行计算和优化的教学项目，�
 
 ```
 cuda_kernel/
-├── elementwise/           # 元素级运算示例
-│   ├── add.cu            # 向量加法（float4 向量化）
-│   └── README.md         # 详细说明
-├── matrix_add/           # 矩阵加法示例
-│   ├── matrix_add.cu    # 多个 kernel 实现和基准测试
-│   └── README.md        # 详细说明
-└── README.md            # 本文件
+├── DSA
+│   └── Indexer.py
+├── README.md
+├── block_manager
+│   └── block_manager.py
+├── color_inversion
+│   ├── README.md
+│   ├── color_inversion.cu
+│   └── color_inversion.py
+├── conv_full
+│   └── conv_full.cu
+├── elementwise
+│   ├── README.md
+│   ├── add.cu
+│   └── oneflow讲解
+│       ├── oneflow.cu
+│       └── oneflow讲解.md
+├── gemm
+│   ├── README.md
+│   └── gemm.cu
+├── matrix_add
+│   ├── README.md
+│   └── matrix_add.cu
+├── matrix_copy
+│   ├── matrix_copy.cu
+│   └── matrix_copy.py
+└── reduce
+    ├── README.md
+    ├── reduce_v0.cu
+    ├── reduce_v1.cu
+    ├── reduce_v2.cu
+    ├── reduce_v3.cu
+    ├── reduce_v4.cu
+    ├── reduce_v5.cu
+    ├── reduce_v6.cu
+    ├── reduce_v7.cu
+    ├── reducion.cuh
+    ├── reducion_py.py
+    └── reducion_trtion.py
 ```
 
 ## 模块介绍
