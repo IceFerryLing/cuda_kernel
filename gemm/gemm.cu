@@ -72,10 +72,12 @@ __global__ void matrix_multiplication_kernel(const float* A, const float* B, flo
     int row0 = blockIdx.y * BLOCK_M;
     int tidx = threadIdx.x;
 
+    // *****************重点*************************
     // 双缓冲 shared memory:第一维 [2] 是 ping/pong buffer
     // sA 注意是 [BLOCK_K][BLOCK_M],即 A 在共享内存中是「转置」存放的:
     //   这样后面读 A 的「一列」(同一个 tk,沿 M 方向的 128 个数) 时是连续的,可被 FLOAT4 一把吃掉
     // 注释: 这里使用 shared memory 双缓冲（ping-pong）以便在计算时并行预取下一块数据。
+    
     // sA 的维度刻意为 [K][M]（转置存放），便于按列连续读取以利用向量化加载。
     __shared__ float sA[2][BLOCK_K][BLOCK_M];
     __shared__ float sB[2][BLOCK_K][BLOCK_N];
